@@ -214,16 +214,16 @@
     </section>
 
     <section class="page" id="page-guide">
-      <section class="card"><div class="card-head"><div><h2>สูตรคำนวณและข้อจำกัดของข้อมูลต้นทาง</h2><p>ค่าที่มาจากเอกสารแนบแยกจากสมมติฐานที่ใช้ในต้นแบบ</p></div></div><div class="card-body">
+      <section class="card"><div class="card-head"><div><h2>สูตรที่ใช้คำนวณ</h2><p>ค่าที่มาจากเอกสารแนบแยกจากสมมติฐานที่ใช้ในต้นแบบ</p></div></div><div class="card-body">
         <div class="guide-grid">
           <div class="guide-item"><h3>1. แปลงกำลังส่งเป็น dBW</h3><div class="formula">P(dBW) = 10 × log10(P(W))</div><p style="margin-top:8px">ใช้เมื่อผู้ใช้กรอกกำลังส่งเป็นวัตต์ และต้องมี P &gt; 0</p></div>
-          <div class="guide-item"><h3>2. ERP รวม</h3><div class="formula">ERP(dBW) = P_TX(dBW) + Gain(dBd) − Loss(dB)</div><div class="formula" style="margin-top:7px">ERP(W) = 10 ^ (ERP(dBW) / 10)</div><div class="formula" style="margin-top:7px">TX(dBW) = ERP(dBW) − Gain(dBd) + Loss(dB)</div><div class="formula" style="margin-top:7px">TX(W) = ERP(W) × 10 ^ ((Loss − Gain) / 10)</div><p style="margin-top:8px">การคำนวณย้อนกลับต้องใช้ ERP รวม (ERP Total) ไม่ใช่ ERP-V หรือ ERP-H เพียงค่าเดียว</p><p style="margin-top:8px">Gain ใช้หน่วย dBd ตามเอกสาร ไม่ใช่ dBi</p></div>
-          <div class="guide-item"><h3>3. แบ่ง ERP ตามโพลาไรเซชัน</h3><div class="formula">V: ERP_V = ERP, ERP_H = 0<br>M: ERP_V = ERP / 2, ERP_H = ERP / 2</div><p style="margin-top:8px">เงื่อนไขตาม DOCX ที่แนบมา; ค่า dBW ของ 0 W จะแสดงเป็น “ไม่เกิด/—”</p></div>
+          <div class="guide-item"><h3>2. ERP รวม</h3><div class="formula">ERP(dBW) = P_TX(dBW) + Gain(dBd) − Loss(dB)</div><div class="formula" style="margin-top:7px">ERP(W) = 10 ^ (ERP(dBW) / 10)</div><div class="formula" style="margin-top:7px">TX(dBW) = ERP(dBW) − Gain(dBd) + Loss(dB)</div><div class="formula" style="margin-top:7px">TX(W) = ERP(W) × 10 ^ ((Loss − Gain) / 10)</div><p style="margin-top:8px">การคำนวณย้อนกลับต้องใช้ ERP รวม (ERP Total) ไม่ใช่ ERP-V หรือ ERP-H เพียงค่าเดียว</p><p style="margin-top:8px">Gain ใช้หน่วย dBd</p></div>
+          <div class="guide-item"><h3>3. แบ่ง ERP ตามโพลาไรเซชัน</h3><div class="formula">V: ERP_V = ERP, ERP_H = 0<br>M: ERP_V = ERP / 2, ERP_H = ERP / 2</div><p style="margin-top:8px">ค่า dBW ของ 0 W จะแสดงเป็น “ไม่เกิด/—”</p></div>
           <div class="guide-item"><h3>4. EMF</h3><div class="formula">R(m) = 0.409 × √ERP(W)</div></div>
         </div>
         <div class="section-divider"></div><p class="subhead">ค่าอัตราขยายจากภาพตาราง Gain</p><div class="table-wrap"><table class="history-table"><thead><tr><th>Bays</th><th>Dipole</th><th>Folded dipole</th><th>Circular 1</th><th>Circular 2</th><th>Circular 3</th></tr></thead><tbody>
-          <tr><td>1</td><td>0</td><td>0</td><td>-3</td><td>-3</td><td>-3</td></tr><tr><td>2</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td></tr><tr><td>4</td><td>6</td><td>6</td><td>3</td><td>3</td><td>3</td></tr><tr><td>6</td><td>8</td><td>8</td><td>5</td><td>5</td><td>5</td></tr><tr><td>8</td><td>9</td><td>9</td><td>6</td><td>6</td><td>6</td></tr><tr><td>10</td><td>11</td><td>11</td><td>7.4</td><td>7.4</td><td>7.4</td></tr><tr><td>12</td><td>13</td><td>13</td><td>8.2</td><td>8.2</td><td>8.2</td></tr><tr><td>16</td><td>18</td><td>18</td><td>—</td><td>—</td><td>—</td></tr>
-        </tbody></table></div><p class="hint">ค่า “—” หมายถึงในภาพตารางไม่มีค่าระบุ ไม่ใช่ Gain = 0 dBd</p>
+          <tr><td>1</td><td>0</td><td>0</td><td>-3</td><td>-3</td><td>-3</td></tr><tr><td>2</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td></tr><tr><td>4</td><td>6</td><td>6</td><td>3</td><td>3</td><td>3</td></tr><tr><td>6</td><td>8</td><td>8</td><td>5</td><td>5</td><td>5</td></tr><tr><td>8</td><td>9</td><td>9</td><td>6</td><td>6</td><td>6</td></tr><tr><td>10</td><td>11</td><td>11</td><td>7.4</td><td>7.4</td><td>7.4</td></tr><tr><td>12</td><td>13</td><td>13</td><td>8.2</td><td>8.2</td><td>8.2</td></tr><tr><td>16</td><td>18</td><td>18</td><td>9</td><td>9</td><td>9</td></tr>
+        </tbody></table></div><p class="hint">Gain ใช้หน่วย dBd</p>
       </div></section>
     </section>
     <p class="footer-note">e-BCS ERP / EMF </p>
